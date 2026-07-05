@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Hi there, I'm Fortunat Hitantsoa Alexandre 👋</h1>
   
-  <!-- Animated Typing Effect -->
+
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=61DAFB&center=true&vCenter=true&width=600&lines=Front-End+Web+Developer;React+%2B+Tailwind+Weaver;Mastering+Full-Stack+Architecture;University+Student" alt="Typing SVG" />
   </a>
@@ -17,7 +17,7 @@ I am a Front-End Web Developer and a university student majoring in Social Psych
 
 ### 🛠️ Tech Stack
 <div align="left">
-  <!-- Front-End Badges -->
+
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind" />
   <img src="https://img.shields.io/badge/Vite-B73BFE?style=for-the-badge&logo=vite&logoColor=FFD62E" alt="Vite" />
@@ -25,7 +25,7 @@ I am a Front-End Web Developer and a university student majoring in Social Psych
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
   <br/><br/>
-  <!-- Back-End & Tools Badges -->
+ 
   <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
   <img src="https://img.shields.io/badge/Appwrite-F02E65?style=for-the-badge&logo=Appwrite&logoColor=white" alt="Appwrite" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
@@ -45,11 +45,6 @@ A modular, highly responsive weather forecasting interface.
 * **Highlight:** Built with modular React components, featuring a functional search bar and interactive hourly forecast tracks.
 * **Links:** [Live Demo](https://alexandredark-glitch.github.io/Weather-App-Front-end-mentor/) | [Source Code](https://github.com/Alexandredark-glitch/Weather-App-Front-end-mentor)
 
-### 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Alexandredark-glitch&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats for Alexandredark-glitch" />
-</div>
 
 ### 📫 Connect with Me
 <div align="left">
