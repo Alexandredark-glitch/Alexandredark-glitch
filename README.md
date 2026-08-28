@@ -74,15 +74,6 @@ I don't just build UIs. I build **systems** — the kind where PostgreSQL, pgvec
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Alexandredark-glitch&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1a1a&title_color=667eea&icon_color=764ba2&text_color=ffffff" height="180" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alexandredark-glitch&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1a1a&title_color=667eea&text_color=ffffff" height="180" alt="Top Languages" />
-</div>
-
----
-
 ## 🎯 Hire Me For
 
 - **AI Platform Engineering** — RAG pipelines, vector search, embedding strategies, constrained LLM generation
