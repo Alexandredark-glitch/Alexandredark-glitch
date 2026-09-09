@@ -5,7 +5,7 @@
   <br/>
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=24&pause=1000&color=667EEA&center=true&vCenter=true&width=850&lines=I+build+AI+platforms+that+out-engineer+most+SaaS+startups;RAG+%2B+Vector+Search+%2B+Real-time+Multi-tenancy;Dual+Auth+Architectures+%26+Shadow+DOM+CDN+Widgets;Self-taught+Full-Stack+Engineer;Social+Psychology+%26+English+Studies+Student;Currently+Open+to+Work+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=24&pause=1000&color=667EEA&center=true&vCenter=true&width=850&lines=SaaS+startups;RAG+%2B+Vector+Search+%2B+Real-time+Multi-tenancy;Dual+Auth+Architectures+%26+Shadow+DOM+CDN+Widgets;Self-taught+Full-Stack+Engineer;Social+Psychology+%26+English+Studies+Student;Currently+Open+to+Work+%F0%9F%9A%80;How+is+it+going+?" alt="Typing SVG" />
   </a>
 
   <br/><br/>
