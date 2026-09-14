@@ -106,3 +106,6 @@ I don't just build UIs. I build **systems** — the kind where PostgreSQL, pgvec
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=120&section=footer" width="100%" alt="Footer Banner" />
 </div>
+
+
+![](https://komarev.com/ghpvc/?username=Alexandredark-glitch&color=ff69b4)
