@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/Status-Open%20to%20Work-brightgreen?style=for-the-badge&labelColor=1a1a1a" />
   <img src="https://img.shields.io/badge/Focus-AI%20Customer%20Support%20Platforms-blueviolet?style=for-the-badge&labelColor=1a1a1a" />
   <img src="https://img.shields.io/badge/Location-Madagascar%20%F0%9F%87%B2%F0%9F%87%AC-ff69b4?style=for-the-badge&labelColor=1a1a1a" />
-  <img src="https://img.shields.io/badge/Stack-React%20%7C%20Supabase%20%7C%20pgvector%20%7C%20Gemini-61DAFB?style=for-the-badge&labelColor=1a1a1a" />
+  <img src="https://img.shields.io/badge/Stack-React%20%7C%20Next.js%20%7C%20Supabase%20%7C%20pgvector%20%7C%20Gemini-61DAFB?style=for-the-badge&labelColor=1a1a1a" />
 
 </div>
 
@@ -52,6 +52,7 @@ I don't just build UIs. I build **systems** — the kind where PostgreSQL, pgvec
 
 ### Frontend & Frameworks
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-B73BFE?style=for-the-badge&logo=vite&logoColor=FFD62E)
