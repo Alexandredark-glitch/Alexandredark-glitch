@@ -21,7 +21,7 @@
 
 ## 🧠 The Vibe
 
-I'm a second-year university student studying **Social Psychology & English Studies** who accidentally became a full-stack engineer. While my classmates write essays, I write **multi-tenant RAG pipelines**, **dual-auth architectures**, and **Shadow DOM CDN widgets** that execute in hostile third-party environments.
+I'm a junior university student studying **English Studies** who accidentally became a full-stack engineer. While my classmates write essays, I write **multi-tenant RAG pipelines**, **dual-auth architectures**, and **Shadow DOM CDN widgets** that execute in hostile third-party environments.
 
 I don't just build UIs. I build **systems** — the kind where PostgreSQL, pgvector, and WebSocket real-time auth hold hands and sing in harmony.
 
